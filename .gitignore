@@ -1,0 +1,6 @@
+/config/
+node_modules/
+.env*
+*.log
+*.tmp
+进度.md

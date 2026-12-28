@@ -1,0 +1,15 @@
+{
+  "name": "frost-pier",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node checkpoint-test.js && node game-test.js && node path-test.js && node six-test.js && node range-test.js",
+    "test:browser": "node browser-suite.js && node settings-test.js"
+  },
+  "dependencies": {
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "playwright-core": "1.49"
+  }
+}
